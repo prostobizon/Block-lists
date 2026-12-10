@@ -1,4 +1,7 @@
 payload:
+- DOMAIN-KEYWORD,razer
+- DOMAIN-KEYWORD,bunkr
+- DOMAIN-KEYWORD,nexus
 - DOMAIN-SUFFIX,turbo.cr
 - DOMAIN-SUFFIX,itch.zone
 - DOMAIN-SUFFIX,itch.io
@@ -9,7 +12,6 @@ payload:
 - DOMAIN-SUFFIX,fileditchfiles.st
 - DOMAIN-SUFFIX,fileditchvids.st
 - DOMAIN-SUFFIX,fandom.com
-- DOMAIN-KEYWORD,razer
 - DOMAIN-SUFFIX,virustotal.com
 - DOMAIN-SUFFIX,picstate.com
 - DOMAIN-SUFFIX,joyreactor.cc
@@ -74,6 +76,5 @@ payload:
 - DOMAIN-SUFFIX,sb-cd.com
 - DOMAIN-SUFFIX,kinozal.me
 - DOMAIN-SUFFIX,vkusnyblog.com
-- DOMAIN-KEYWORD,bunkr
 - DOMAIN-SUFFIX,erome.com
 - DOMAIN-SUFFIX,titsintops.com
