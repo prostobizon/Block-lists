@@ -1,7 +1,7 @@
 payload:
 - DOMAIN-KEYWORD,razer
 - DOMAIN-KEYWORD,bunkr
-- DOMAIN-KEYWORD,nexus
+- DOMAIN-SUFFIX,files.nexus-cdn.com
 - DOMAIN-SUFFIX,turbo.cr
 - DOMAIN-SUFFIX,itch.zone
 - DOMAIN-SUFFIX,itch.io
