@@ -1,6 +1,6 @@
 payload:
 - DOMAIN-SUFFIX,fastpic.org
-- DOMAIN-SUFFIX,vivo.com
+#- DOMAIN-SUFFIX,vivo.com
 - DOMAIN-SUFFIX,simpcity.cr
 - DOMAIN-SUFFIX,ploadbay.net
 - DOMAIN-SUFFIX,5xmf.xoomlia.com
